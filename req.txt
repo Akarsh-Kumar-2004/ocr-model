@@ -1,0 +1,7 @@
+ultralytics 
+easyocr 
+opencv-python
+pandas 
+matplotlib 
+seaborn
+https://raw.githubusercontent.com/ultralytics/yolov5/master/requirements.txt
